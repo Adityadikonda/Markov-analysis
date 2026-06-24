@@ -1,0 +1,23 @@
+# Byte-compiled
+__pycache__/
+*.pyc
+
+# Environments
+.env
+venv/
+.venv/
+env/
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+Thumbs.db
+.DS_Store
+
+# Data
+data/user_sessions.csv
+
+# Output images (auto-generated)
+output/*.png
